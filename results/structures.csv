@@ -1,0 +1,10 @@
+structure,records,insert_median_ms,lookup_median_ms,approx_payload_bytes,lookups
+array,1000,0.034,0.754,4000,300
+linked,1000,0.069,0.458,JVM-dependent,300
+stack,1000,0.111,1.815,JVM-dependent,300
+array,10000,0.135,0.483,40000,300
+linked,10000,0.252,6.054,JVM-dependent,300
+stack,10000,0.364,1.268,JVM-dependent,300
+array,100000,0.797,4.205,400000,300
+linked,100000,1.883,61.112,JVM-dependent,300
+stack,100000,1.343,18.237,JVM-dependent,300

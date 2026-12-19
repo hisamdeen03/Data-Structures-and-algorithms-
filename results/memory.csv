@@ -1,0 +1,10 @@
+structure,records,retained_heap_delta_bytes
+array,1000,0
+linked,1000,23840
+stack,1000,4384
+array,10000,25304
+linked,10000,384904
+stack,10000,201480
+array,100000,386432
+linked,100000,4031144
+stack,100000,2022464

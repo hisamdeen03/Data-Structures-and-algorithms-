@@ -1,0 +1,7 @@
+algorithm,records,median_ms,repeat_count,seed
+insertion,1000,0.794,5,20262210
+merge,1000,0.144,5,20262210
+insertion,10000,10.230,5,20271210
+merge,10000,1.197,5,20271210
+insertion,100000,1163.069,5,20361210
+merge,100000,14.983,5,20361210

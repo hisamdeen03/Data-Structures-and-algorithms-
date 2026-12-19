@@ -1,0 +1,14 @@
+GridCare: 8 locations, 2 closed roads. Type help.
+> Dijkstra: Maradankadawala -> Nawakkulama -> Ihalagama -> Kekirawa Town -> Palugaswewa -> Habarana (30 min)
+Step[selected=Maradankadawala, distances=Maradankadawala=0; Nawakkulama=4; Olukaranda=7; Ihalagama=INF; Kekirawa Town=INF; Ganewalpola=INF; Palugaswewa=INF; Habarana=INF]
+Step[selected=Nawakkulama, distances=Maradankadawala=0; Nawakkulama=4; Olukaranda=7; Ihalagama=9; Kekirawa Town=INF; Ganewalpola=INF; Palugaswewa=INF; Habarana=INF]
+Step[selected=Olukaranda, distances=Maradankadawala=0; Nawakkulama=4; Olukaranda=7; Ihalagama=9; Kekirawa Town=19; Ganewalpola=INF; Palugaswewa=INF; Habarana=INF]
+Step[selected=Ihalagama, distances=Maradankadawala=0; Nawakkulama=4; Olukaranda=7; Ihalagama=9; Kekirawa Town=15; Ganewalpola=16; Palugaswewa=INF; Habarana=INF]
+Step[selected=Kekirawa Town, distances=Maradankadawala=0; Nawakkulama=4; Olukaranda=7; Ihalagama=9; Kekirawa Town=15; Ganewalpola=16; Palugaswewa=23; Habarana=INF]
+Step[selected=Ganewalpola, distances=Maradankadawala=0; Nawakkulama=4; Olukaranda=7; Ihalagama=9; Kekirawa Town=15; Ganewalpola=16; Palugaswewa=23; Habarana=32]
+Step[selected=Palugaswewa, distances=Maradankadawala=0; Nawakkulama=4; Olukaranda=7; Ihalagama=9; Kekirawa Town=15; Ganewalpola=16; Palugaswewa=23; Habarana=30]
+Step[selected=Habarana, distances=Maradankadawala=0; Nawakkulama=4; Olukaranda=7; Ihalagama=9; Kekirawa Town=15; Ganewalpola=16; Palugaswewa=23; Habarana=30]
+Bellman-Ford: Maradankadawala -> Nawakkulama -> Ihalagama -> Kekirawa Town -> Palugaswewa -> Habarana (30 min)
+Step[selected=pass 1, distances=Maradankadawala=0; Nawakkulama=4; Olukaranda=7; Ihalagama=9; Kekirawa Town=15; Ganewalpola=16; Palugaswewa=23; Habarana=30]
+Step[selected=pass 2, distances=Maradankadawala=0; Nawakkulama=4; Olukaranda=7; Ihalagama=9; Kekirawa Town=15; Ganewalpola=16; Palugaswewa=23; Habarana=30]
+> 

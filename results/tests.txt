@@ -1,0 +1,16 @@
+PASS T01 at least eight named places
+PASS T02 ID digit 6 requires two closures
+PASS T03 Dijkstra route avoids closures
+PASS T04 Bellman-Ford agrees with Dijkstra
+PASS T05 FIFO receipt order
+PASS T06 priority then nearest crew
+PASS T07 equal priority follows receipt order
+PASS T08 undo restores fault and crew
+PASS T09 undone fault can dispatch again
+PASS T10 no available crew
+PASS T11 unknown location
+PASS T12 duplicate fault ID
+PASS T13 invalid priority
+PASS T14 empty fault queue
+PASS T15 empty undo history
+ALL 15 TESTS PASSED

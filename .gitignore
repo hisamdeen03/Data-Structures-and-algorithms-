@@ -1,0 +1,6 @@
+out/
+.idea/
+.vscode/
+*.class
+*.log
+GridCare_DSA_Assignment.zip

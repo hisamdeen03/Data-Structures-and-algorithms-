@@ -1,0 +1,26 @@
+# Maradankadawala area. Named places are real; links and minutes are illustrative model assumptions.
+# Student ID last digit 6: exactly two hypothetical flood closures.
+location,Maradankadawala
+location,Nawakkulama
+location,Olukaranda
+location,Ihalagama
+location,Kekirawa Town
+location,Ganewalpola
+location,Palugaswewa
+location,Habarana
+road,Maradankadawala,Nawakkulama,4
+road,Maradankadawala,Olukaranda,7
+road,Nawakkulama,Ihalagama,5
+road,Nawakkulama,Ganewalpola,10
+road,Olukaranda,Ihalagama,3
+road,Olukaranda,Kekirawa Town,12
+road,Ihalagama,Kekirawa Town,6
+road,Ihalagama,Ganewalpola,7
+road,Kekirawa Town,Ganewalpola,8
+road,Kekirawa Town,Palugaswewa,8
+road,Ganewalpola,Palugaswewa,9
+road,Palugaswewa,Habarana,7
+road,Ganewalpola,Habarana,16
+road,Kekirawa Town,Habarana,15
+closed,Nawakkulama,Ganewalpola
+closed,Kekirawa Town,Habarana
